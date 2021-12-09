@@ -113,4 +113,5 @@
 3. [Сайт "Bstudy"](https://bstudy.net/720182/informatika/pogreshnosti_vychisleniy)
 4. [Сайт "Метрология"](http://bourabai.ru/metrology/metrology14.htm)
 5. [Сайт "Прикладная оптика"](http://aco.ifmo.ru/el_books/numerical_methods/lectures/app_1.html)
-6. [ГОСТ Р ИСО 5725-3-2002 Точность (правильность и прецизионность) методов и результатов измерений](https://internet-law.ru/stroyka/text/11260/)
+6. [ГОСТ Р ИСО 5725-3-2002 Точность (правильность и прецизионность) методов и результатов измерений. Часть 3](https://internet-law.ru/stroyka/text/11260/)
+7. [ГОСТ Р ИСО 5725-3-2002 Точность (правильность и прецизионность) методов и результатов измерений. Часть 1](http://docs.cntd.ru/document/1200029975)
